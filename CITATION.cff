@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or build upon the ETVP in your research, please cite the original work."
+title: "Evidence Triangulation and Validation Protocol (ETVP)"
+authors:
+  - family-names: Davidson
+    given-names: Oshen
+version: "1.0"
+date-released: "2026-12-30"
+license: CC-BY-4.0
+url: "https://github.com/oshendh/evidence-triangulation-validation-protocol"
+preferred-citation:
+  type: generic
+  title: "Evidence Triangulation and Validation Protocol (ETVP)"
+  authors:
+    - family-names: Davidson
+      given-names: Oshen
+  year: 2026
+  version: "1.0"
+  url: "https://github.com/oshendh/evidence-triangulation-validation-protocol"

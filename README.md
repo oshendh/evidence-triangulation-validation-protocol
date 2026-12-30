@@ -83,3 +83,15 @@ Even if reviewers agree, that alone wouldn’t tell us whether the records are u
 A record that accurately reflects the evidence available today could become misleading as new findings emerge. Researchers would need to revisit earlier claims and document how the new evidence affects their assessments. Ultimately, do the benefits of using these records justify the time and resources required to keep them accurate and up to date?
 
 [Proposed pilot](PROPOSAL.md#proposed-pilot) · [References](REFERENCES.md)
+
+## Citation
+
+If you use or build upon the ETVP in your research, please cite the original work.
+
+> Davidson, O. (2026). *Evidence Triangulation and Validation Protocol (ETVP)* (Version 1.0). GitHub. https://github.com/oshendh/evidence-triangulation-validation-protocol
+
+[Citation metadata](CITATION.cff)
+
+## License
+
+© 2026 Oshen Davidson. The original research materials in this repository are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE) for the full terms.
